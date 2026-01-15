@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 514629037160642d096b2f2cf231d5ee, type: 3}
+  m_Name: Profile_Ferias
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseProfile
+  backgroundImage: {fileID: 21300000, guid: e29589c6d83ae4d4ab2946982e1fae71, type: 3}
+  floorPrefab: {fileID: 3922587889851213647, guid: ea9bc5eb2643b4a19acd2dc01a88a62c, type: 3}
+  phaseName: Ferias
+  nextPhase: {fileID: 11400000, guid: 0acef50311d3f4489957406620f13bea, type: 2}
+  isCanon: 1
+  phaseLength: 50
+  availableStyles: []
+  density: 0.3

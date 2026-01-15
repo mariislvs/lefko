@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 643cf34f8f9ae43a0899e15610ca35e6, type: 3}
+  m_Name: Style_Infancia_1
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseStyleData
+  styleName: Infancia_C
+  groundPrefabs:
+  - {fileID: 1117771389814234773, guid: d4fc085c7d902493b8a04f90aa36d178, type: 3}
+  - {fileID: 6064678618790188441, guid: 53b4ec432480a4d19ba58c9d17079a58, type: 3}
+  - {fileID: 6735163536420362739, guid: afca95af225114d99b7965eaa9e49b2a, type: 3}
+  - {fileID: 4695243735347182080, guid: 1d0b1c7048c7f4122936e6f0ee630e79, type: 3}
+  ceilingPrefabs:
+  - {fileID: 5425401131708487213, guid: ef292828fe7f844dd92a26c50d00c5cf, type: 3}
+  - {fileID: 1415331047322415760, guid: 0d0802ba0f1b346be8dbe4077aa41bf0, type: 3}
+  - {fileID: 9189235089245713177, guid: 71ecd9789231e4170af3eb1ce3360f2e, type: 3}
+  - {fileID: 6621180526474397649, guid: c4738a42f872445e682020a97faa45e6, type: 3}
+  platformPrefabs:
+  - {fileID: 7980443606736873906, guid: 80609749fbc0f40d8bbb08dbaa6336a5, type: 3}
+  - {fileID: 5203644944737804066, guid: 1b4d13425cd4943c0a126c85b0e772c3, type: 3}
+  - {fileID: 6541759606785070970, guid: b1f32e519b0554d09a2cfd774a86366a, type: 3}
+  - {fileID: 1471061324781275956, guid: 1226006194cc74afe8a8622250e09b15, type: 3}

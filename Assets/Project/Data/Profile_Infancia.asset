@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 514629037160642d096b2f2cf231d5ee, type: 3}
+  m_Name: Profile_Infancia
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseProfile
+  backgroundImage: {fileID: 21300000, guid: 3913732f47af846f3b48d35fea94cd71, type: 3}
+  floorPrefab: {fileID: 3922587889851213647, guid: ea9bc5eb2643b4a19acd2dc01a88a62c, type: 3}
+  phaseName: Infancia
+  nextPhase: {fileID: 11400000, guid: 7fd9d0b5bb4ef4386bf2945ed3a7dc74, type: 2}
+  isCanon: 0
+  phaseLength: 8
+  availableStyles:
+  - {fileID: 11400000, guid: 6ad36d9264af7464783818e66950de39, type: 2}
+  - {fileID: 11400000, guid: ddfa8937ab53c4c9291bd9955166eeaa, type: 2}
+  - {fileID: 11400000, guid: 225bb23fe86ac40ed8eaf4f8051aa6a5, type: 2}
+  density: 0.8

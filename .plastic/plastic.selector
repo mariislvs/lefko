@@ -1,0 +1,4 @@
+repository "Lefkó 2025-12-12_20-11-01/Lefkó@6872796508649@cloud"
+  path "/"
+    br "/main"
+    co "/main"

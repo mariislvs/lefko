@@ -1,0 +1,1638 @@
+fileFormatVersion: 2
+guid: e3e2a7c32c94b4cc6af6e4ba3c81613d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1742050471295858174
+    second: plat1_0
+  - first:
+      213: -8310372490694786288
+    second: plat1_1
+  - first:
+      213: -8601780746360605057
+    second: plat1_2
+  - first:
+      213: 6072953317253809701
+    second: plat1_3
+  - first:
+      213: 4439501833892657407
+    second: plat1_4
+  - first:
+      213: -7550326407089181800
+    second: plat1_5
+  - first:
+      213: -7196831839848447602
+    second: plat1_6
+  - first:
+      213: 6164805461530062493
+    second: plat1_7
+  - first:
+      213: -6693552820133832839
+    second: plat1_8
+  - first:
+      213: -6641341919353255074
+    second: plat1_9
+  - first:
+      213: 582550054514198573
+    second: plat1_10
+  - first:
+      213: -99602475565169653
+    second: plat1_11
+  - first:
+      213: 7005349174019430131
+    second: plat1_12
+  - first:
+      213: -6533014472142953986
+    second: plat1_13
+  - first:
+      213: 1789119158230981457
+    second: plat1_14
+  - first:
+      213: 2835214725521625909
+    second: plat1_15
+  - first:
+      213: -4286131486699090796
+    second: plat1_16
+  - first:
+      213: 8257638149177769356
+    second: plat1_17
+  - first:
+      213: 8948767428559970575
+    second: plat1_18
+  - first:
+      213: 6629457798002417022
+    second: plat1_19
+  - first:
+      213: -3451619252760186608
+    second: plat1_20
+  - first:
+      213: -3272812843666930877
+    second: plat1_21
+  - first:
+      213: -4265470182476259372
+    second: plat1_22
+  - first:
+      213: 1591225554947867739
+    second: plat1_23
+  - first:
+      213: -7066215419884802826
+    second: plat1_24
+  - first:
+      213: 2297217124106312287
+    second: plat1_25
+  - first:
+      213: -6777730983785107631
+    second: plat1_26
+  - first:
+      213: 458721055275620745
+    second: plat1_27
+  - first:
+      213: 4519490815781951207
+    second: plat1_28
+  - first:
+      213: -8610644969175303685
+    second: plat1_29
+  - first:
+      213: 3105931728302707647
+    second: plat1_30
+  - first:
+      213: 4100612398419187328
+    second: plat1_31
+  - first:
+      213: 3052806581297723631
+    second: plat1_32
+  - first:
+      213: -5208430414714707875
+    second: plat1_33
+  - first:
+      213: -2103126712778713689
+    second: plat1_34
+  - first:
+      213: 3074847556549700809
+    second: plat1_35
+  - first:
+      213: 8688368523330997511
+    second: plat1_36
+  - first:
+      213: 6764930176475077966
+    second: plat1_37
+  - first:
+      213: 8528052257323794764
+    second: plat1_38
+  - first:
+      213: 6007290750389537913
+    second: plat1_39
+  - first:
+      213: 5294462385648523281
+    second: plat1_40
+  - first:
+      213: -5287649243712310949
+    second: plat1_41
+  - first:
+      213: 4145391210653089750
+    second: plat1_42
+  - first:
+      213: 6116324181032265869
+    second: plat1_43
+  - first:
+      213: -1428036215408390046
+    second: plat1_44
+  - first:
+      213: -5644180487825420712
+    second: plat1_45
+  - first:
+      213: 3422876401425454749
+    second: plat1_46
+  - first:
+      213: 7271226863037717399
+    second: plat1_47
+  - first:
+      213: 4357164458411550622
+    second: plat1_48
+  - first:
+      213: -3693539947809993195
+    second: plat1_49
+  - first:
+      213: 5649340411365637412
+    second: plat1_50
+  - first:
+      213: 29999338061064210
+    second: plat1_51
+  - first:
+      213: -3387448801313530225
+    second: plat1_52
+  - first:
+      213: 221325110443765722
+    second: plat1_53
+  - first:
+      213: -8355268691002809446
+    second: plat1_54
+  - first:
+      213: 203709910648541417
+    second: plat1_55
+  - first:
+      213: 5487269778562788078
+    second: plat1_56
+  - first:
+      213: -5516592309743958130
+    second: plat1_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: plat1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 10
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20acb9d735ef2d7e0800000000000000
+      internalID: -1742050471295858174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_1
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 6
+        width: 14
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01385fcff30abac80800000000000000
+      internalID: -8310372490694786288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_2
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 11
+        width: 11
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76b1614cf550a880800000000000000
+      internalID: -8601780746360605057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 19
+        width: 8
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526817cbdd6774450800000000000000
+      internalID: 6072953317253809701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_4
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 23
+        width: 10
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8fddc75674c9d30800000000000000
+      internalID: 4439501833892657407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_5
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 29
+        width: 9
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ba237d22ad73790800000000000000
+      internalID: -7550326407089181800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 33
+        width: 9
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81cc957297bf1c90800000000000000
+      internalID: -7196831839848447602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_7
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 37
+        width: 8
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e23eb97e9cd8550800000000000000
+      internalID: 6164805461530062493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 43
+        width: 12
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977db9e8c29bb13a0800000000000000
+      internalID: -6693552820133832839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_9
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 43
+        width: 8
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bc90136b635d3a0800000000000000
+      internalID: -6641341919353255074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_10
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 47
+        width: 8
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2804372032a51800800000000000000
+      internalID: 582550054514198573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_11
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 52
+        width: 8
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04403183142e9ef0800000000000000
+      internalID: -99602475565169653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_12
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 54
+        width: 11
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6110535fff73160800000000000000
+      internalID: 7005349174019430131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_13
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 56
+        width: 8
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1ee6373f11655a0800000000000000
+      internalID: -6533014472142953986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_14
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 61
+        width: 10
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b143f256a34d810800000000000000
+      internalID: 1789119158230981457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_15
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 65
+        width: 9
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5335ca075c4b85720800000000000000
+      internalID: 2835214725521625909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_16
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 67
+        width: 10
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c0faa2f1a9484c0800000000000000
+      internalID: -4286131486699090796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_17
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 69
+        width: 8
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d74755526099270800000000000000
+      internalID: 8257638149177769356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_18
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 69
+        width: 10
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0127ec4098603c70800000000000000
+      internalID: 8948767428559970575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_19
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 70
+        width: 11
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d906f2eb0900c50800000000000000
+      internalID: 6629457798002417022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_20
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 68
+        width: 8
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011745bb3926910d0800000000000000
+      internalID: -3451619252760186608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_21
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 67
+        width: 10
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34385ec0f02a492d0800000000000000
+      internalID: -3272812843666930877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 65
+        width: 6
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df5b7de7710ec4c0800000000000000
+      internalID: -4265470182476259372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_23
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 64
+        width: 8
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b540138263b251610800000000000000
+      internalID: 1591225554947867739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_24
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 61
+        width: 7
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fce0679382cfed90800000000000000
+      internalID: -7066215419884802826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_25
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 58
+        width: 7
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a1d4e9dca51ef10800000000000000
+      internalID: 2297217124106312287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_26
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 60
+        width: 10
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f64588499a0f1a0800000000000000
+      internalID: -6777730983785107631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_27
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 57
+        width: 10
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98912be8e54bd5600800000000000000
+      internalID: 458721055275620745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_28
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 55
+        width: 9
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6d250a3f478be30800000000000000
+      internalID: 4519490815781951207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_29
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 52
+        width: 8
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf93d4d8508d08880800000000000000
+      internalID: -8610644969175303685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_30
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 48
+        width: 7
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb31912737c7a1b20800000000000000
+      internalID: 3105931728302707647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_31
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 43
+        width: 8
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0869659104d48e830800000000000000
+      internalID: 4100612398419187328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_32
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 41
+        width: 8
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8b936496fbd5a20800000000000000
+      internalID: 3052806581297723631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_33
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 38
+        width: 8
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e69d1220f7b7b0800000000000000
+      internalID: -5208430414714707875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_34
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 35
+        width: 9
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a59037c56130d2e0800000000000000
+      internalID: -2103126712778713689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_35
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 31
+        width: 9
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc6f9abf8d0caa20800000000000000
+      internalID: 3074847556549700809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_36
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 27
+        width: 6
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d44d69329439870800000000000000
+      internalID: 8688368523330997511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_37
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 25
+        width: 9
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d1e13472cd1ed50800000000000000
+      internalID: 6764930176475077966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_38
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 25
+        width: 9
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41c0cf285ab95670800000000000000
+      internalID: 8528052257323794764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_39
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 22
+        width: 10
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c45770c1f2e5350800000000000000
+      internalID: 6007290750389537913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_40
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 18
+        width: 9
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1185f3d0d75b97940800000000000000
+      internalID: 5294462385648523281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_41
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 20
+        width: 11
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b513aab270f7e96b0800000000000000
+      internalID: -5287649243712310949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_42
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 20
+        width: 10
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dff006c753678930800000000000000
+      internalID: 4145391210653089750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_43
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 19
+        width: 9
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d886f8ddf6c81e450800000000000000
+      internalID: 6116324181032265869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_44
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 20
+        width: 9
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260903ec0a89e2ce0800000000000000
+      internalID: -1428036215408390046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_45
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 20
+        width: 8
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e89fe10c7dba1b0800000000000000
+      internalID: -5644180487825420712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_46
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 22
+        width: 9
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d961801b3ff708f20800000000000000
+      internalID: 3422876401425454749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_47
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 25
+        width: 8
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b14acae4698e460800000000000000
+      internalID: 7271226863037717399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_48
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 25
+        width: 12
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97e39b5df1c77c30800000000000000
+      internalID: 4357164458411550622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_49
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 27
+        width: 9
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e02179cf8edbcc0800000000000000
+      internalID: -3693539947809993195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_50
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 29
+        width: 8
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d35b23c2d766e40800000000000000
+      internalID: 5649340411365637412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_51
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 34
+        width: 8
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21860a03d349a6000800000000000000
+      internalID: 29999338061064210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_52
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 39
+        width: 10
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e52ee334d5df0d0800000000000000
+      internalID: -3387448801313530225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_53
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 43
+        width: 9
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfefdbe30e421300800000000000000
+      internalID: 221325110443765722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_54
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 49
+        width: 7
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93a5d5c46f1c0c80800000000000000
+      internalID: -8355268691002809446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_55
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 55
+        width: 6
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0de6d9519b3d200800000000000000
+      internalID: 203709910648541417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_56
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 60
+        width: 8
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeaa8f17ac2b62c40800000000000000
+      internalID: 5487269778562788078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plat1_57
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 64
+        width: 9
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e874f0fb5802173b0800000000000000
+      internalID: -5516592309743958130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      plat1_0: -1742050471295858174
+      plat1_1: -8310372490694786288
+      plat1_10: 582550054514198573
+      plat1_11: -99602475565169653
+      plat1_12: 7005349174019430131
+      plat1_13: -6533014472142953986
+      plat1_14: 1789119158230981457
+      plat1_15: 2835214725521625909
+      plat1_16: -4286131486699090796
+      plat1_17: 8257638149177769356
+      plat1_18: 8948767428559970575
+      plat1_19: 6629457798002417022
+      plat1_2: -8601780746360605057
+      plat1_20: -3451619252760186608
+      plat1_21: -3272812843666930877
+      plat1_22: -4265470182476259372
+      plat1_23: 1591225554947867739
+      plat1_24: -7066215419884802826
+      plat1_25: 2297217124106312287
+      plat1_26: -6777730983785107631
+      plat1_27: 458721055275620745
+      plat1_28: 4519490815781951207
+      plat1_29: -8610644969175303685
+      plat1_3: 6072953317253809701
+      plat1_30: 3105931728302707647
+      plat1_31: 4100612398419187328
+      plat1_32: 3052806581297723631
+      plat1_33: -5208430414714707875
+      plat1_34: -2103126712778713689
+      plat1_35: 3074847556549700809
+      plat1_36: 8688368523330997511
+      plat1_37: 6764930176475077966
+      plat1_38: 8528052257323794764
+      plat1_39: 6007290750389537913
+      plat1_4: 4439501833892657407
+      plat1_40: 5294462385648523281
+      plat1_41: -5287649243712310949
+      plat1_42: 4145391210653089750
+      plat1_43: 6116324181032265869
+      plat1_44: -1428036215408390046
+      plat1_45: -5644180487825420712
+      plat1_46: 3422876401425454749
+      plat1_47: 7271226863037717399
+      plat1_48: 4357164458411550622
+      plat1_49: -3693539947809993195
+      plat1_5: -7550326407089181800
+      plat1_50: 5649340411365637412
+      plat1_51: 29999338061064210
+      plat1_52: -3387448801313530225
+      plat1_53: 221325110443765722
+      plat1_54: -8355268691002809446
+      plat1_55: 203709910648541417
+      plat1_56: 5487269778562788078
+      plat1_57: -5516592309743958130
+      plat1_6: -7196831839848447602
+      plat1_7: 6164805461530062493
+      plat1_8: -6693552820133832839
+      plat1_9: -6641341919353255074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

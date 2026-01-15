@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 514629037160642d096b2f2cf231d5ee, type: 3}
+  m_Name: Profile_Morte
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseProfile
+  backgroundImage: {fileID: 21300000, guid: 511721311ca684b01b7eeaec5c235390, type: 3}
+  floorPrefab: {fileID: 3922587889851213647, guid: ea9bc5eb2643b4a19acd2dc01a88a62c, type: 3}
+  phaseName: Morte
+  nextPhase: {fileID: 0}
+  isCanon: 1
+  phaseLength: 50
+  availableStyles: []
+  density: 0.3
